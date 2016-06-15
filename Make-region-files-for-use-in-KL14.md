@@ -20,3 +20,4 @@ polygon or box from the region menu, as these are the shapes my masker
 understands. There can be as many regions as you like (though I have never
 tried more than 10) in a file.
 
+<img width="364" alt="image_coordinates" src="https://cloud.githubusercontent.com/assets/12392015/16085363/1d97416e-331c-11e6-974a-44c0dfbfc233.png">
