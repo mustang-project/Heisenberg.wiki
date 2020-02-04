@@ -1,4 +1,4 @@
-Welcome to the KL14 wiki!
+Welcome to the <span style="font-variant:small-caps;">Heisenberg</span> wiki!
 
 **Sections:**
 1. Dependencies:
