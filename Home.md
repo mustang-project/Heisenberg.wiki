@@ -3,7 +3,7 @@ Welcome to the HEISENBERG wiki!
 
 
 **Sections:**
-1. Dependencies:
+1. Dependences:
     * [List of packages required to run HEISENBERG](https://github.com/mustang-project/Heisenberg/wiki/Dependencies)
 1.  Mask_tool:
     * [Make region files for use in HEISENBERG](https://github.com/mustang-project/KL14/wiki/Make-region-files-for-use-in-KL14)
