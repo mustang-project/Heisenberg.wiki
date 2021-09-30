@@ -7,3 +7,10 @@ https://ui.adsabs.harvard.edu/abs/2014MNRAS.439.3239K/abstract
 
 http://arxiv.org/abs/1401.4459
 
+# Scripts
+
+Fortran and IDL scripts were provided with the Kruijssen & Longmore (2014) paper, which are provided in the 2014/ folder of this repository. 
+
+The Fortran routines are provided in a module and therefore cannot be used as stand-alone tools. In order to function properly, the module and its functions need to be called from a program that they are used in. Example programs are provided in the 2014/KL14principle_F90/ folder. A more detailed explanation is available in the routine header.
+
+The IDL routines can be used from the IDL command line as stand-alone tools, and can also be called from any desired program. As for the Fortran routines, a more detailed explanation is available in the routine header.
